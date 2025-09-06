@@ -1,0 +1,15 @@
+
+[
+  {
+    "id": 1,
+    "question": "What is the capital of France?",
+    "options": ["Paris", "Berlin", "Rome", "Madrid"],
+    "correct": "Paris"
+  },
+  {
+    "id": 2,
+    "question": "Which is the largest planet?",
+    "options": ["Earth", "Mars", "Jupiter", "Saturn"],
+    "correct": "Jupiter"
+  }
+]
